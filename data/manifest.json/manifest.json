@@ -1,0 +1,37 @@
+{
+  "folders": [
+    {
+      "id": "old-testament",
+      "label": "العهد القديم",
+      "items": [
+        {
+          "id": "psalm-23",
+          "path": "data/old-testament/psalm-23.json",
+          "title": "المزمور ٢٣"
+        }
+      ]
+    },
+    {
+      "id": "new-testament",
+      "label": "العهد الجديد",
+      "items": [
+        {
+          "id": "mark-01",
+          "path": "data/new-testament/mark-01.json",
+          "title": "إنجيل مرقس ١"
+        }
+      ]
+    },
+    {
+      "id": "youth-topics",
+      "label": "موضوعات شبابية",
+      "items": [
+        {
+          "id": "discernment-and-focus",
+          "path": "data/youth-topics/discernment-and-focus.json",
+          "title": "التمييز والتركيز"
+        }
+      ]
+    }
+  ]
+}
